@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Dhananjay Yadav</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="./index.html">Dhananjay Yadav</a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="./index.html">Home</a>
+        <a class="nav__link" href="./about.html">About</a>
+        <a class="nav__link" href="./contact.html">Contact</a>
+        <a class="nav__link nav__link--cta" id="navLoginLink" href="./login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--top">
+      <div class="container">
+        <h1 class="page-title">Contact</h1>
+        <p class="lead">Want to collaborate or ask something? Send a message.</p>
+
+        <div class="grid grid--2">
+          <div class="panel">
+            <h2 class="panel__title">Message me</h2>
+            <form class="form" onsubmit="event.preventDefault(); showToast('Message saved (demo)!');">
+              <label class="form__label" for="name">Your Name</label>
+              <input class="form__input" id="name" name="name" type="text" placeholder="Enter your name" required />
+
+              <label class="form__label" for="email">Email</label>
+              <input class="form__input" id="email" name="email" type="email" placeholder="Enter your email" required />
+
+              <label class="form__label" for="message">Message</label>
+              <textarea class="form__input form__textarea" id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+              <button class="btn btn--primary" type="submit">Send</button>
+            </form>
+          </div>
+
+          <div class="panel panel--sticky">
+            <h2 class="panel__title">Quick details</h2>
+            <div class="info">
+              <div class="info__row">
+                <span class="info__key">Name</span>
+                <span class="info__val">Dhananjay Yadav</span>
+              </div>
+              <div class="info__row">
+                <span class="info__key">Status</span>
+                <span class="info__val">BTech 3rd year</span>
+              </div>
+              <div class="info__row">
+                <span class="info__key">College</span>
+                <span class="info__val">Ramswaroop College</span>
+              </div>
+              <div class="info__row">
+                <span class="info__key">Email</span>
+                <span class="info__val">yourmail@example.com</span>
+              </div>
+              <div class="info__row">
+                <span class="info__key">Phone</span>
+                <span class="info__val">+91 99999 99999</span>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+            <p class="small muted">
+              This is a demo contact form. You can replace the email/phone with your real details.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="muted">© <span id="year"></span> Dhananjay Yadav</span>
+      <span class="muted">BTech 3rd Year | Ramswaroop College</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+

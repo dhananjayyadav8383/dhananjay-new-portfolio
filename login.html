@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Dhananjay Yadav</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="./index.html">Dhananjay Yadav</a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="./index.html">Home</a>
+        <a class="nav__link" href="./about.html">About</a>
+        <a class="nav__link" href="./contact.html">Contact</a>
+        <a class="nav__link nav__link--cta" href="./login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--top">
+      <div class="container">
+        <div class="grid grid--2" style="align-items: start;">
+          <div class="panel">
+            <h1 class="page-title" style="margin-top: 0;">Login</h1>
+            <p class="lead">Click login to show the Logout button (demo authentication).</p>
+
+            <div id="authArea">
+              <div class="auth" id="loginBox">
+                <label class="form__label" for="username">Username</label>
+                <input class="form__input" id="username" type="text" placeholder="Enter any username" autocomplete="username" />
+
+                <label class="form__label" for="password">Password</label>
+                <input class="form__input" id="password" type="password" placeholder="Enter any password" autocomplete="current-password" />
+
+                <div class="row row--gap" style="margin-top: 14px;">
+                  <button class="btn btn--primary" id="loginBtn" type="button">Login</button>
+                  <button class="btn btn--ghost" id="clearBtn" type="button" title="Clears login state">Clear</button>
+                </div>
+
+                <p class="small muted" style="margin-top: 10px;">
+                  No backend used. This page stores login state in <code>localStorage</code>.
+                </p>
+              </div>
+
+              <div class="auth auth--done" id="logoutBox" hidden>
+                <h2 class="panel__title">Welcome, <span id="who"></span> 👋</h2>
+                <p class="muted">You are logged in. Logout to return to login screen.</p>
+
+                <button class="btn btn--danger" id="logoutBtn" type="button">Logout</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel panel--sticky">
+            <h2 class="panel__title">About You</h2>
+            <div class="profileCard">
+              <div class="profileCard__avatar" aria-hidden="true"></div>
+              <div>
+                <div class="profileCard__name">Dhananjay Yadav</div>
+                <div class="profileCard__meta">BTech 3rd year</div>
+                <div class="profileCard__meta">Ramswaroop College</div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <h3 class="small muted" style="margin: 0 0 10px 0;">What happens on login?</h3>
+            <ul class="list">
+              <li>Click <strong>Login</strong>.</li>
+              <li>Logout button appears instantly.</li>
+              <li>Click <strong>Logout</strong> to go back.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="muted">© <span id="year"></span> Dhananjay Yadav</span>
+      <span class="muted">BTech 3rd Year | Ramswaroop College</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+
